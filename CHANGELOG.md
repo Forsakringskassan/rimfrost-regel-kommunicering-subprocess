@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-kommunicering-subprocess.
 
+## 0.1.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump dependencies ([c8078](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-subprocess/commit/c8078e186f22c80) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([a7983](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-subprocess/commit/a7983b31c142d40) renovate[bot])  
 ## 0.1.0 (2026-11-27)
 
 ### Features
