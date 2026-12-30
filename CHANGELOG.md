@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-kommunicering-subprocess.
 
+## 0.2.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([7504d](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-subprocess/commit/7504d4363b60c8b) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([754c7](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-subprocess/commit/754c792b3d97c19) renovate[bot])  
 ## 0.1.1 (2026-12-04)
 
 ### Bug Fixes
