@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-kommunicering-subprocess.
 
+## 0.2.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-process to 2.3.0 ([c3f32](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-subprocess/commit/c3f32f547a6e585) Ulf Slunga)  
+
 ## 0.2.0 (2026-12-29)
 
 ### Features
